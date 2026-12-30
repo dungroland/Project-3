@@ -1,0 +1,12 @@
+profile: paper_sa
+mode: strict
+bandwidth: [10, 100]
+budget: {strict: 35}
+sa:
+  initial_temperature: 1000
+  minimum_temperature: 1
+  cooling: 0.95
+  iterations_per_temperature: 80
+  ip_k: 5
+  optical_k: 4
+  coefficients: {flow: 20, capacity: 0.15, spectrum: 25, consistency: 20, non_disruptive: 20}
