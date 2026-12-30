@@ -1,0 +1,339 @@
+[1/310      2s] A milp       D=  5 ρ=35 seed= 23 -> 18→9 optimal
+[2/310      2s] A milp       D=  5 ρ=35 seed= 17 -> 14→8 optimal
+[3/310      3s] A milp       D=  5 ρ=35 seed= 41 -> 17→7 optimal
+[4/310     11s] A sa_ptrans1 D=  5 ρ=35 seed= 23 -> 18→18 feasible
+[5/310     11s] A sa_ptrans1 D=  5 ρ=35 seed= 61 -> 14→11 feasible
+[6/310     12s] A milp       D=  5 ρ=35 seed= 61 -> 14→7 optimal
+[7/310     12s] A sa_ptrans1 D=  5 ρ=35 seed= 41 -> 17→17 feasible
+[8/310     12s] A sa_ptrans1 D=  5 ρ=35 seed= 17 -> 14→13 feasible
+[9/310     13s] A sa         D=  5 ρ=35 seed= 61 -> 14→13 feasible
+[10/310     13s] A sa         D=  5 ρ=35 seed= 41 -> 17→9 feasible
+[11/310     13s] A sa         D=  5 ρ=35 seed= 23 -> 18→13 feasible
+[12/310     13s] A milp       D=  5 ρ=35 seed=113 -> 12→6 optimal
+[13/310     14s] A milp       D=  5 ρ=35 seed= 89 -> 15→10 optimal
+[14/310     14s] A sa         D=  5 ρ=35 seed= 17 -> 14→12 feasible
+[15/310     14s] A milp       D=  5 ρ=35 seed=151 -> 21→9 optimal
+[16/310     20s] A sa_ptrans1 D=  5 ρ=35 seed= 89 -> 15→11 feasible
+[17/310     21s] A milp       D=  5 ρ=35 seed=191 -> 14→6 optimal
+[18/310     21s] A sa_ptrans1 D=  5 ρ=35 seed=113 -> 12→6 feasible
+[19/310     21s] A sa         D=  5 ρ=35 seed=113 -> 12→8 feasible
+[20/310     21s] A sa         D=  5 ρ=35 seed= 89 -> 15→12 feasible
+[21/310     21s] A sa_ptrans1 D=  5 ρ=35 seed=191 -> 14→11 feasible
+[22/310     22s] A milp       D=  5 ρ=35 seed=239 -> 13→7 optimal
+[23/310     22s] A milp       D=  5 ρ=35 seed=293 -> 18→8 optimal
+[24/310     23s] A sa_ptrans1 D=  5 ρ=35 seed=151 -> 21→20 feasible
+[25/310     23s] A sa         D=  5 ρ=35 seed=191 -> 14→11 feasible
+[26/310     26s] A sa         D=  5 ρ=35 seed=151 -> 21→16 feasible
+[27/310     28s] A milp       D= 20 ρ=35 seed= 17 -> 45→25 optimal
+[28/310     28s] A sa_ptrans1 D=  5 ρ=35 seed=239 -> 13→7 feasible
+[29/310     31s] A sa         D=  5 ρ=35 seed=239 -> 13→10 feasible
+[30/310     31s] A sa_ptrans1 D=  5 ρ=35 seed=293 -> 18→9 feasible
+[31/310     33s] A sa         D=  5 ρ=35 seed=293 -> 18→14 feasible
+[32/310     34s] A milp       D= 20 ρ=35 seed= 41 -> 53→23 optimal
+[33/310     42s] A sa_ptrans1 D= 20 ρ=35 seed= 17 -> 45→45 feasible
+[34/310     44s] A sa_ptrans1 D= 20 ρ=35 seed= 23 -> 41→40 feasible
+[35/310     47s] A sa         D= 20 ρ=35 seed= 17 -> 45→37 feasible
+[36/310     48s] A sa         D= 20 ρ=35 seed= 23 -> 41→25 feasible
+[37/310     51s] A sa_ptrans1 D= 20 ρ=35 seed= 41 -> 53→53 feasible
+[38/310     58s] A milp       D= 20 ρ=35 seed= 23 -> 41→21 optimal
+[39/310     59s] A sa         D= 20 ρ=35 seed= 61 -> 44→36 feasible
+[40/310     59s] A sa         D= 20 ρ=35 seed= 41 -> 53→44 feasible
+[41/310     59s] A sa_ptrans1 D= 20 ρ=35 seed= 61 -> 44→44 feasible
+[42/310     68s] A sa_ptrans1 D= 20 ρ=35 seed= 89 -> 46→46 feasible
+[43/310     74s] A milp       D= 20 ρ=35 seed= 61 -> 44→28 timeout_feasible
+[44/310     76s] A sa         D= 20 ρ=35 seed= 89 -> 46→37 feasible
+[45/310     79s] A milp       D= 20 ρ=35 seed= 89 -> 46→28 optimal
+[46/310     80s] A sa_ptrans1 D= 20 ρ=35 seed=113 -> 50→48 feasible
+[47/310     81s] A milp       D= 20 ρ=35 seed=191 -> 44→23 optimal
+[48/310     83s] A milp       D= 20 ρ=35 seed=151 -> 48→24 optimal
+[49/310     88s] A sa         D= 20 ρ=35 seed=151 -> 48→37 feasible
+[50/310     89s] A milp       D= 20 ρ=35 seed=113 -> 50→24 timeout_feasible
+[51/310     89s] A sa_ptrans1 D= 20 ρ=35 seed=151 -> 48→48 feasible
+[52/310     89s] A sa         D= 20 ρ=35 seed=113 -> 50→39 feasible
+[53/310     91s] A milp       D= 20 ρ=35 seed=239 -> 43→21 optimal
+[54/310    100s] A sa_ptrans1 D= 20 ρ=35 seed=191 -> 44→44 feasible
+[55/310    100s] A sa         D= 20 ρ=35 seed=191 -> 44→41 feasible
+[56/310    100s] A milp       D= 40 ρ=35 seed= 17 -> 86→51 optimal
+[57/310    101s] A sa_ptrans1 D= 20 ρ=35 seed=239 -> 43→43 feasible
+[58/310    106s] A sa         D= 20 ρ=35 seed=239 -> 43→38 feasible
+[59/310    106s] A sa_ptrans1 D= 20 ρ=35 seed=293 -> 46→46 feasible
+[60/310    115s] A sa         D= 20 ρ=35 seed=293 -> 46→41 feasible
+[61/310    119s] A milp       D= 20 ρ=35 seed=293 -> 46→26 timeout_feasible
+[62/310    120s] A milp       D= 40 ρ=35 seed= 41 -> 85→50 optimal
+[63/310    127s] A sa_ptrans1 D= 40 ρ=35 seed= 23 -> 71→71 feasible
+[64/310    131s] A sa_ptrans1 D= 40 ρ=35 seed= 17 -> 86→86 feasible
+[65/310    131s] A milp       D= 40 ρ=35 seed= 61 -> 90→55 optimal
+[66/310    133s] A sa         D= 40 ρ=35 seed= 17 -> 86→70 feasible
+[67/310    136s] A milp       D= 40 ρ=35 seed= 23 -> 71→41 timeout_feasible
+[68/310    136s] A milp       D= 40 ρ=35 seed= 89 -> 91→56 optimal
+[69/310    137s] A sa         D= 40 ρ=35 seed= 23 -> 71→58 feasible
+[70/310    146s] A sa_ptrans1 D= 40 ρ=35 seed= 41 -> 85→85 feasible
+[71/310    148s] A milp       D= 40 ρ=35 seed=113 -> 92→57 optimal
+[72/310    166s] A sa         D= 40 ρ=35 seed= 41 -> 85→76 feasible
+[73/310    218s] A sa_ptrans1 D= 40 ρ=35 seed= 61 -> 90→90 feasible
+[74/310    220s] A milp       D= 40 ρ=35 seed=151 -> 87→52 optimal
+[75/310    234s] A sa_ptrans1 D= 40 ρ=35 seed= 89 -> 91→91 feasible
+[76/310    237s] A sa         D= 40 ρ=35 seed= 61 -> 90→69 feasible
+[77/310    238s] A milp       D= 40 ρ=35 seed=191 -> 84→49 optimal
+[78/310    258s] A sa_ptrans1 D= 40 ρ=35 seed=113 -> 92→91 feasible
+[79/310    292s] A sa         D= 40 ρ=35 seed= 89 -> 91→82 feasible
+[80/310    296s] A milp       D= 40 ρ=35 seed=239 -> 83→48 optimal
+[81/310    302s] A sa_ptrans1 D= 40 ρ=35 seed=151 -> 87→87 feasible
+[82/310    309s] A sa         D= 40 ρ=35 seed=113 -> 92→80 feasible
+[83/310    312s] A milp       D= 40 ρ=35 seed=293 -> 82→47 optimal
+[84/310    334s] A sa         D= 40 ρ=35 seed=151 -> 87→71 feasible
+[85/310    353s] A sa_ptrans1 D= 40 ρ=35 seed=191 -> 84→84 feasible
+[86/310    354s] A milp       D= 70 ρ=35 seed= 17 -> 147→112 optimal
+[87/310    381s] A sa_ptrans1 D= 40 ρ=35 seed=239 -> 83→83 feasible
+[88/310    393s] A sa         D= 40 ρ=35 seed=191 -> 84→72 feasible
+[89/310    395s] A milp       D= 70 ρ=35 seed= 23 -> 133→98 optimal
+[90/310    399s] A sa         D= 40 ρ=35 seed=239 -> 83→73 feasible
+[91/310    402s] A sa_ptrans1 D= 40 ρ=35 seed=293 -> 82→82 feasible
+[92/310    404s] A milp       D= 70 ρ=35 seed= 41 -> 151→116 optimal
+[93/310    437s] A sa         D= 40 ρ=35 seed=293 -> 82→61 feasible
+[94/310    523s] A sa_ptrans1 D= 70 ρ=35 seed= 17 -> 147→147 feasible
+[95/310    525s] A milp       D= 70 ρ=35 seed= 61 -> 147→112 optimal
+[96/310    535s] A sa_ptrans1 D= 70 ρ=35 seed= 23 -> 133→133 feasible
+[97/310    541s] A sa         D= 70 ρ=35 seed= 17 -> 147→112 feasible
+[98/310    542s] A milp       D= 70 ρ=35 seed= 89 -> 164→129 optimal
+[99/310    563s] A sa         D= 70 ρ=35 seed= 23 -> 133→102 feasible
+[100/310    582s] A sa_ptrans1 D= 70 ρ=35 seed= 41 -> 151→151 feasible
+[101/310    584s] A milp       D= 70 ρ=35 seed=113 -> 154→119 optimal
+[102/310    610s] A sa_ptrans1 D= 70 ρ=35 seed= 61 -> 147→147 feasible
+[103/310    626s] A sa         D= 70 ρ=35 seed= 41 -> 151→116 feasible
+[104/310    627s] A sa         D= 70 ρ=35 seed= 61 -> 147→112 feasible
+[105/310    628s] A milp       D= 70 ρ=35 seed=151 -> 159→124 optimal
+[106/310    716s] A sa_ptrans1 D= 70 ρ=35 seed= 89 -> 164→164 feasible
+[107/310    717s] A milp       D= 70 ρ=35 seed=191 -> 132→97 optimal
+[108/310    733s] A sa_ptrans1 D= 70 ρ=35 seed=113 -> 154→154 feasible
+[109/310    779s] A sa_ptrans1 D= 70 ρ=35 seed=191 -> 132→132 feasible
+[110/310    781s] A milp       D= 70 ρ=35 seed=239 -> 149→114 optimal
+[111/310    781s] A sa         D= 70 ρ=35 seed= 89 -> 164→145 feasible
+[112/310    784s] A sa         D= 70 ρ=35 seed=113 -> 154→131 feasible
+[113/310    785s] A sa_ptrans1 D= 70 ρ=35 seed=151 -> 159→159 feasible
+[114/310    785s] A milp       D= 70 ρ=35 seed=293 -> 143→108 optimal
+[115/310    826s] A sa         D= 70 ρ=35 seed=151 -> 159→124 feasible
+[116/310    827s] A milp       D=100 ρ=35 seed= 17 -> 208→173 optimal
+[117/310    838s] A sa         D= 70 ρ=35 seed=191 -> 132→105 feasible
+[118/310    904s] A sa_ptrans1 D= 70 ρ=35 seed=239 -> 149→149 feasible
+[119/310    905s] A milp       D=100 ρ=35 seed= 23 -> 193→158 optimal
+[120/310    950s] A sa_ptrans1 D= 70 ρ=35 seed=293 -> 143→143 feasible
+[121/310    961s] A sa         D= 70 ρ=35 seed=239 -> 149→126 feasible
+[122/310    962s] A milp       D=100 ρ=35 seed= 41 -> 222→187 optimal
+[123/310   1026s] A sa         D= 70 ρ=35 seed=293 -> 143→113 feasible
+[124/310   1039s] A sa_ptrans1 D=100 ρ=35 seed= 17 -> 208→207 feasible
+[125/310   1041s] A milp       D=100 ρ=35 seed= 61 -> 208→173 optimal
+[126/310   1061s] A sa_ptrans1 D=100 ρ=35 seed= 23 -> 193→193 feasible
+[127/310   1093s] A sa         D=100 ρ=35 seed= 17 -> 208→173 feasible
+[128/310   1094s] A milp       D=100 ρ=35 seed= 89 -> 229→194 optimal
+[129/310   1126s] A sa         D=100 ρ=35 seed= 23 -> 193→158 feasible
+[130/310   1208s] A sa_ptrans1 D=100 ρ=35 seed= 41 -> 222→222 feasible
+[131/310   1210s] A milp       D=100 ρ=35 seed=113 -> 221→186 optimal
+[132/310   1241s] A sa         D=100 ρ=35 seed= 41 -> 222→189 feasible
+[133/310   1251s] A sa_ptrans1 D=100 ρ=35 seed= 61 -> 208→208 feasible
+[134/310   1252s] A milp       D=100 ρ=35 seed=151 -> 223→188 optimal
+[135/310   1295s] A sa         D=100 ρ=35 seed= 61 -> 208→175 feasible
+[136/310   1327s] A sa_ptrans1 D=100 ρ=35 seed= 89 -> 229→229 feasible
+[137/310   1329s] A milp       D=100 ρ=35 seed=191 -> 187→152 optimal
+[138/310   1379s] A sa         D=100 ρ=35 seed= 89 -> 229→194 feasible
+[139/310   1383s] A sa_ptrans1 D=100 ρ=35 seed=113 -> 221→221 feasible
+[140/310   1384s] A milp       D=100 ρ=35 seed=239 -> 204→169 optimal
+[141/310   1447s] A sa         D=100 ρ=35 seed=113 -> 221→188 feasible
+[142/310   1489s] A sa_ptrans1 D=100 ρ=35 seed=151 -> 223→223 feasible
+[143/310   1491s] A milp       D=100 ρ=35 seed=293 -> 196→161 optimal
+[144/310   1524s] A sa_ptrans1 D=100 ρ=35 seed=191 -> 187→187 feasible
+[145/310   1545s] A sa         D=100 ρ=35 seed=151 -> 223→188 feasible
+[146/310   1561s] A sa         D=100 ρ=35 seed=191 -> 187→162 feasible
+[147/310   1562s] B sa         D= 20 ρ= 5 seed= 17 -> 45→40 feasible
+[148/310   1591s] B sa         D= 20 ρ= 5 seed= 23 -> 41→36 feasible
+[149/310   1611s] A sa_ptrans1 D=100 ρ=35 seed=239 -> 204→204 feasible
+[150/310   1627s] A sa         D=100 ρ=35 seed=239 -> 204→169 feasible
+[151/310   1627s] B sa         D= 20 ρ= 5 seed= 41 -> 53→48 feasible
+[152/310   1633s] B sa         D= 20 ρ= 5 seed= 61 -> 44→41 feasible
+[153/310   1633s] B sa         D= 20 ρ= 5 seed= 89 -> 46→41 feasible
+[154/310   1667s] B sa         D= 20 ρ= 5 seed=113 -> 50→45 feasible
+[155/310   1672s] A sa_ptrans1 D=100 ρ=35 seed=293 -> 196→196 feasible
+[156/310   1674s] A sa         D=100 ρ=35 seed=293 -> 196→161 feasible
+[157/310   1685s] B sa         D= 20 ρ= 5 seed=151 -> 48→43 feasible
+[158/310   1694s] B sa         D= 20 ρ= 5 seed=239 -> 43→38 feasible
+[159/310   1697s] B sa         D= 20 ρ= 5 seed=191 -> 44→39 feasible
+[160/310   1705s] B sa         D= 20 ρ=15 seed= 17 -> 45→35 feasible
+[161/310   1705s] B sa         D= 20 ρ= 5 seed=293 -> 46→41 feasible
+[162/310   1730s] B sa         D= 20 ρ=15 seed= 23 -> 41→28 feasible
+[163/310   1747s] B sa         D= 20 ρ=15 seed= 61 -> 44→36 feasible
+[164/310   1760s] B sa         D= 20 ρ=15 seed= 41 -> 53→48 feasible
+[165/310   1761s] B sa         D= 20 ρ=15 seed= 89 -> 46→43 feasible
+[166/310   1772s] B sa         D= 20 ρ=15 seed=151 -> 48→37 feasible
+[167/310   1773s] B sa         D= 20 ρ=15 seed=113 -> 50→40 feasible
+[168/310   1776s] B sa         D= 20 ρ=15 seed=239 -> 43→36 feasible
+[169/310   1779s] B sa         D= 20 ρ=15 seed=191 -> 44→41 feasible
+[170/310   1812s] B sa         D= 20 ρ=15 seed=293 -> 46→42 feasible
+[171/310   1831s] B sa         D= 20 ρ=25 seed= 17 -> 45→37 feasible
+[172/310   1832s] B sa         D= 20 ρ=25 seed= 23 -> 41→24 feasible
+[173/310   1849s] B sa         D= 20 ρ=25 seed= 41 -> 53→34 feasible
+[174/310   1856s] B sa         D= 20 ρ=25 seed= 61 -> 44→36 feasible
+[175/310   1858s] B sa         D= 20 ρ=25 seed= 89 -> 46→38 feasible
+[176/310   1865s] B sa         D= 20 ρ=25 seed=151 -> 48→37 feasible
+[177/310   1867s] B sa         D= 20 ρ=25 seed=113 -> 50→40 feasible
+[178/310   1892s] B sa         D= 20 ρ=25 seed=191 -> 44→41 feasible
+[179/310   1911s] B sa         D= 20 ρ=25 seed=239 -> 43→36 feasible
+[180/310   1916s] B sa         D= 20 ρ=25 seed=293 -> 46→41 feasible
+[181/310   1929s] B sa         D= 20 ρ=35 seed= 23 -> 41→25 feasible
+[182/310   1933s] B sa         D= 20 ρ=35 seed= 17 -> 45→37 feasible
+[183/310   1946s] B sa         D= 20 ρ=35 seed= 61 -> 44→36 feasible
+[184/310   1950s] B sa         D= 20 ρ=35 seed= 41 -> 53→44 feasible
+[185/310   1950s] B sa         D= 20 ρ=35 seed= 89 -> 46→37 feasible
+[186/310   1984s] B sa         D= 20 ρ=35 seed=113 -> 50→39 feasible
+[187/310   1992s] B sa         D= 20 ρ=35 seed=151 -> 48→37 feasible
+[188/310   1993s] B sa         D= 20 ρ=35 seed=191 -> 44→41 feasible
+[189/310   2007s] B sa         D= 20 ρ=35 seed=239 -> 43→38 feasible
+[190/310   2019s] B sa         D= 20 ρ=35 seed=293 -> 46→41 feasible
+[191/310   2061s] B sa         D= 40 ρ= 5 seed= 23 -> 71→66 feasible
+[192/310   2074s] B sa         D= 40 ρ= 5 seed= 17 -> 86→81 feasible
+[193/310   2077s] B sa         D= 40 ρ= 5 seed= 41 -> 85→80 feasible
+[194/310   2125s] B sa         D= 40 ρ= 5 seed= 61 -> 90→85 feasible
+[195/310   2128s] B sa         D= 40 ρ= 5 seed= 89 -> 91→86 feasible
+[196/310   2131s] B sa         D= 40 ρ= 5 seed=113 -> 92→87 feasible
+[197/310   2144s] B sa         D= 40 ρ= 5 seed=151 -> 87→82 feasible
+[198/310   2157s] B sa         D= 40 ρ= 5 seed=191 -> 84→79 feasible
+[199/310   2182s] B sa         D= 40 ρ= 5 seed=239 -> 83→78 feasible
+[200/310   2205s] B sa         D= 40 ρ= 5 seed=293 -> 82→77 feasible
+[201/310   2210s] B sa         D= 40 ρ=15 seed= 17 -> 86→71 feasible
+[202/310   2241s] B sa         D= 40 ρ=15 seed= 23 -> 71→56 feasible
+[203/310   2257s] B sa         D= 40 ρ=15 seed= 41 -> 85→70 feasible
+[204/310   2263s] B sa         D= 40 ρ=15 seed= 61 -> 90→77 feasible
+[205/310   2270s] B sa         D= 40 ρ=15 seed= 89 -> 91→76 feasible
+[206/310   2281s] B sa         D= 40 ρ=15 seed=113 -> 92→77 feasible
+[207/310   2304s] B sa         D= 40 ρ=15 seed=151 -> 87→72 feasible
+[208/310   2315s] B sa         D= 40 ρ=15 seed=239 -> 83→68 feasible
+[209/310   2325s] B sa         D= 40 ρ=15 seed=191 -> 84→73 feasible
+[210/310   2341s] B sa         D= 40 ρ=15 seed=293 -> 82→67 feasible
+[211/310   2356s] B sa         D= 40 ρ=25 seed= 23 -> 71→56 feasible
+[212/310   2362s] B sa         D= 40 ρ=25 seed= 17 -> 86→67 feasible
+[213/310   2374s] B sa         D= 40 ρ=25 seed= 41 -> 85→62 feasible
+[214/310   2391s] B sa         D= 40 ρ=25 seed= 61 -> 90→71 feasible
+[215/310   2410s] B sa         D= 40 ρ=25 seed= 89 -> 91→70 feasible
+[216/310   2424s] B sa         D= 40 ρ=25 seed=113 -> 92→75 feasible
+[217/310   2432s] B sa         D= 40 ρ=25 seed=151 -> 87→76 feasible
+[218/310   2451s] B sa         D= 40 ρ=25 seed=191 -> 84→71 feasible
+[219/310   2455s] B sa         D= 40 ρ=25 seed=239 -> 83→66 feasible
+[220/310   2467s] B sa         D= 40 ρ=25 seed=293 -> 82→69 feasible
+[221/310   2483s] B sa         D= 40 ρ=35 seed= 17 -> 86→70 feasible
+[222/310   2489s] B sa         D= 40 ρ=35 seed= 23 -> 71→58 feasible
+[223/310   2532s] B sa         D= 40 ρ=35 seed= 41 -> 85→76 feasible
+[224/310   2547s] B sa         D= 40 ρ=35 seed= 61 -> 90→69 feasible
+[225/310   2559s] B sa         D= 40 ρ=35 seed= 89 -> 91→82 feasible
+[226/310   2580s] B sa         D= 40 ρ=35 seed=151 -> 87→71 feasible
+[227/310   2581s] B sa         D= 40 ρ=35 seed=113 -> 92→80 feasible
+[228/310   2599s] B sa         D= 40 ρ=35 seed=191 -> 84→72 feasible
+[229/310   2609s] B sa         D= 40 ρ=35 seed=239 -> 83→73 feasible
+[230/310   2609s] B sa         D= 40 ρ=35 seed=293 -> 82→61 feasible
+[231/310   2684s] B sa         D= 60 ρ= 5 seed= 17 -> 126→121 feasible
+[232/310   2686s] B sa         D= 60 ρ= 5 seed= 23 -> 110→105 feasible
+[233/310   2711s] B sa         D= 60 ρ= 5 seed= 41 -> 131→126 feasible
+[234/310   2720s] B sa         D= 60 ρ= 5 seed= 61 -> 126→121 feasible
+[235/310   2740s] B sa         D= 60 ρ= 5 seed= 89 -> 145→140 feasible
+[236/310   2746s] B sa         D= 60 ρ= 5 seed=113 -> 128→123 feasible
+[237/310   2748s] B sa         D= 60 ρ= 5 seed=191 -> 120→115 feasible
+[238/310   2760s] B sa         D= 60 ρ= 5 seed=151 -> 136→131 feasible
+[239/310   2826s] B sa         D= 60 ρ= 5 seed=239 -> 128→123 feasible
+[240/310   2833s] B sa         D= 60 ρ= 5 seed=293 -> 131→126 feasible
+[241/310   2850s] B sa         D= 60 ρ=15 seed= 23 -> 110→95 feasible
+[242/310   2854s] B sa         D= 60 ρ=15 seed= 17 -> 126→111 feasible
+[243/310   2886s] B sa         D= 60 ρ=15 seed= 41 -> 131→116 feasible
+[244/310   2887s] B sa         D= 60 ρ=15 seed= 61 -> 126→111 feasible
+[245/310   2911s] B sa         D= 60 ρ=15 seed= 89 -> 145→130 feasible
+[246/310   2912s] B sa         D= 60 ρ=15 seed=113 -> 128→113 feasible
+[247/310   2997s] B sa         D= 60 ρ=15 seed=191 -> 120→105 feasible
+[248/310   3012s] B sa         D= 60 ρ=15 seed=151 -> 136→121 feasible
+[249/310   3042s] B sa         D= 60 ρ=15 seed=239 -> 128→113 feasible
+[250/310   3061s] B sa         D= 60 ρ=15 seed=293 -> 131→116 feasible
+[251/310   3085s] B sa         D= 60 ρ=25 seed= 23 -> 110→85 feasible
+[252/310   3094s] B sa         D= 60 ρ=25 seed= 17 -> None→None error
+[253/310   3094s] B sa         D= 60 ρ=25 seed= 41 -> None→None error
+[254/310   3094s] B sa         D= 60 ρ=25 seed= 61 -> None→None error
+[255/310   3094s] B sa         D= 60 ρ=25 seed= 89 -> None→None error
+[256/310   3094s] B sa         D= 60 ρ=25 seed=113 -> None→None error
+[257/310   3094s] B sa         D= 60 ρ=25 seed=151 -> None→None error
+[258/310   3094s] B sa         D= 60 ρ=25 seed=191 -> None→None error
+[259/310   3094s] B sa         D= 60 ρ=25 seed=239 -> None→None error
+[260/310   3094s] B sa         D= 60 ρ=25 seed=293 -> None→None error
+[261/310   3094s] B sa         D= 60 ρ=35 seed= 17 -> None→None error
+[262/310   3094s] B sa         D= 60 ρ=35 seed= 23 -> None→None error
+[263/310   3094s] B sa         D= 60 ρ=35 seed= 41 -> None→None error
+[264/310   3094s] B sa         D= 60 ρ=35 seed= 61 -> None→None error
+[265/310   3094s] B sa         D= 60 ρ=35 seed= 89 -> None→None error
+[266/310   3094s] B sa         D= 60 ρ=35 seed=113 -> None→None error
+[267/310   3094s] B sa         D= 60 ρ=35 seed=151 -> None→None error
+[268/310   3094s] B sa         D= 60 ρ=35 seed=191 -> None→None error
+[269/310   3094s] B sa         D= 60 ρ=35 seed=239 -> None→None error
+[270/310   3094s] B sa         D= 60 ρ=35 seed=293 -> None→None error
+[271/310   3094s] B sa         D=100 ρ= 5 seed= 17 -> None→None error
+[272/310   3094s] B sa         D=100 ρ= 5 seed= 23 -> None→None error
+[273/310   3094s] B sa         D=100 ρ= 5 seed= 41 -> None→None error
+[274/310   3094s] B sa         D=100 ρ= 5 seed= 61 -> None→None error
+[275/310   3094s] B sa         D=100 ρ= 5 seed= 89 -> None→None error
+[276/310   3094s] B sa         D=100 ρ= 5 seed=113 -> None→None error
+[277/310   3094s] B sa         D=100 ρ= 5 seed=151 -> None→None error
+[278/310   3094s] B sa         D=100 ρ= 5 seed=191 -> None→None error
+[279/310   3094s] B sa         D=100 ρ= 5 seed=239 -> None→None error
+[280/310   3094s] B sa         D=100 ρ= 5 seed=293 -> None→None error
+[281/310   3094s] B sa         D=100 ρ=15 seed= 17 -> None→None error
+[282/310   3094s] B sa         D=100 ρ=15 seed= 23 -> None→None error
+[283/310   3094s] B sa         D=100 ρ=15 seed= 41 -> None→None error
+[284/310   3094s] B sa         D=100 ρ=15 seed= 61 -> None→None error
+[285/310   3094s] B sa         D=100 ρ=15 seed= 89 -> None→None error
+[286/310   3094s] B sa         D=100 ρ=15 seed=113 -> None→None error
+[287/310   3094s] B sa         D=100 ρ=15 seed=151 -> None→None error
+[288/310   3094s] B sa         D=100 ρ=15 seed=191 -> None→None error
+[289/310   3094s] B sa         D=100 ρ=15 seed=239 -> None→None error
+[290/310   3094s] B sa         D=100 ρ=15 seed=293 -> None→None error
+[291/310   3094s] B sa         D=100 ρ=25 seed= 17 -> None→None error
+[292/310   3094s] B sa         D=100 ρ=25 seed= 23 -> None→None error
+[293/310   3094s] B sa         D=100 ρ=25 seed= 41 -> None→None error
+[294/310   3094s] B sa         D=100 ρ=25 seed= 61 -> None→None error
+[295/310   3094s] B sa         D=100 ρ=25 seed= 89 -> None→None error
+[296/310   3094s] B sa         D=100 ρ=25 seed=113 -> None→None error
+[297/310   3094s] B sa         D=100 ρ=25 seed=151 -> None→None error
+[298/310   3094s] B sa         D=100 ρ=25 seed=191 -> None→None error
+[299/310   3094s] B sa         D=100 ρ=25 seed=239 -> None→None error
+[300/310   3094s] B sa         D=100 ρ=25 seed=293 -> None→None error
+[301/310   3094s] B sa         D=100 ρ=35 seed= 17 -> None→None error
+[302/310   3094s] B sa         D=100 ρ=35 seed= 23 -> None→None error
+[303/310   3094s] B sa         D=100 ρ=35 seed= 41 -> None→None error
+[304/310   3094s] B sa         D=100 ρ=35 seed= 61 -> None→None error
+[305/310   3094s] B sa         D=100 ρ=35 seed= 89 -> None→None error
+[306/310   3094s] B sa         D=100 ρ=35 seed=113 -> None→None error
+[307/310   3094s] B sa         D=100 ρ=35 seed=151 -> None→None error
+[308/310   3094s] B sa         D=100 ρ=35 seed=191 -> None→None error
+[309/310   3094s] B sa         D=100 ρ=35 seed=239 -> None→None error
+[310/310   3094s] B sa         D=100 ρ=35 seed=293 -> None→None error
+                                       initial_lightpaths        lightpath_count        improvement_percent        initial_load_percent       network_load_percent       added       removed       runtime       
+                                                     mean    std            mean    std                mean    std                 mean   std                 mean   std  mean   std    mean   std    mean    std
+experiment algorithm  demand_level rho                                                                                                                                                                           
+A          milp       5            35                15.6   2.80             7.7   1.34               50.10   7.85                 2.81  0.62                 1.32  0.36   6.6  2.12    14.5  3.14    0.49   0.49
+                      20           35                46.0   3.53            24.3   2.50               46.97   6.16                 8.33  1.00                 4.66  0.55   5.8  1.75    27.5  2.51   16.72  13.92
+                      40           35                85.1   6.01            50.6   4.79               40.63   1.67                15.61  1.23                10.44  0.98   0.2  0.63    34.7  0.95    4.25   9.17
+                      70           35               147.9  10.17           112.9  10.17               23.77   1.67                27.45  2.26                22.35  2.26   0.0  0.00    35.0  0.00    1.47   0.57
+                      100          35               209.1  14.32           174.1  14.32               16.81   1.17                38.18  2.41                33.18  2.35   0.0  0.00    35.0  0.00    1.09   0.20
+           sa         5            35                15.6   2.80            11.8   2.39               24.01  10.74                 2.81  0.62                 2.22  0.54   2.0  1.41     5.8  2.86   10.95   1.13
+                      20           35                46.0   3.53            37.5   5.04               18.58   8.81                 8.33  1.00                 6.70  1.09   9.3  3.06    17.8  4.96   26.30   2.70
+                      40           35                85.1   6.01            71.2   7.50               16.41   5.34                15.61  1.23                13.28  1.22  10.1  2.33    24.0  2.26  125.06  57.82
+                      70           35               147.9  10.17           118.6  13.00               19.95   4.38                27.45  2.26                22.10  2.53   2.8  3.01    32.1  3.00  233.14  15.36
+                      100          35               209.1  14.32           175.7  13.27               16.00   1.49                38.18  2.41                32.31  2.38   0.8  1.55    34.2  1.55  319.90  21.51
+           sa_ptrans1 5            35                15.6   2.80            12.3   4.69               22.76  20.15                 2.81  0.62                 2.15  1.15   3.8  2.74     7.1  4.82    8.76   0.98
+                      20           35                46.0   3.53            45.7   3.50                0.64   1.41                 8.33  1.00                 8.27  0.97   0.8  1.69     1.1  2.33   18.84   1.84
+                      40           35                85.1   6.01            85.0   5.89                0.11   0.34                15.61  1.23                15.59  1.22   0.1  0.32     0.2  0.63   87.93  42.32
+                      70           35               147.9  10.17           147.9  10.17                0.00   0.00                27.45  2.26                27.45  2.26   0.0  0.00     0.0  0.00  171.55  12.10
+                      100          35               209.1  14.32           209.0  14.33                0.05   0.15                38.18  2.41                38.15  2.44   0.0  0.00     0.1  0.32  241.68  16.28
+B          sa         20           5                 46.0   3.53            41.2   3.46               10.47   1.51                 8.33  1.00                 7.49  0.96   0.1  0.32     4.9  0.32   72.19   4.51
+                                   15                46.0   3.53            38.6   5.46               16.28   8.33                 8.33  1.00                 6.85  1.24   3.3  1.64    10.7  2.31   75.25   6.66
+                                   25                46.0   3.53            36.4   4.93               20.75  10.54                 8.33  1.00                 6.59  0.89   6.5  2.46    16.1  4.28   83.37   5.23
+                                   35                46.0   3.53            37.5   5.04               18.58   8.81                 8.33  1.00                 6.70  1.09   9.3  3.06    17.8  4.96   82.66   6.07
+                      40           5                 85.1   6.01            80.1   6.01                5.90   0.46                15.61  1.23                14.62  1.20   0.0  0.00     5.0  0.00  130.67   9.18
+                                   15                85.1   6.01            70.7   6.25               17.01   2.19                15.61  1.23                12.92  1.29   0.3  0.67    14.7  0.67  120.56  11.01
+                                   25                85.1   6.01            68.3   5.96               19.74   4.21                15.61  1.23                12.47  1.17   4.1  1.91    20.9  1.91  104.92   5.30
+                                   35                85.1   6.01            71.2   7.50               16.41   5.34                15.61  1.23                13.28  1.22  10.1  2.33    24.0  2.26  121.14  10.34
+                      60           5                128.1   9.23           123.1   9.23                3.92   0.29                23.30  1.94                22.48  1.99   0.0  0.00     5.0  0.00  146.79   6.86
+                                   15               128.1   9.23           113.1   9.23               11.77   0.87                23.30  1.94                20.55  1.77   0.0  0.00    15.0  0.00  162.56  25.20
+                                   25               110.0    NaN            85.0    NaN               22.73    NaN                20.46   NaN                16.07   NaN   0.0   NaN    25.0   NaN  197.08    NaN
