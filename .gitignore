@@ -1,0 +1,14 @@
+.tooling/
+.venv*/
+__pycache__/
+.pytest_cache/
+*.pyc
+.env
+node_modules/
+dist/
+*.sqlite*
+.ipynb_checkpoints/
+artifacts/checkpoints/
+
+.env-python
+*.tsbuildinfo
