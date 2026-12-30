@@ -1,0 +1,121 @@
+60 tác vụ cần chạy (0 đã có).
+[1/60    100s] sa   D=120 seed= 17 -> 391→391 feasible 98.9s
+[2/60    199s] sa   D=120 seed= 23 -> 389→389 feasible 99.2s
+[3/60    601s] milp D=120 seed= 17 -> 391→302 timeout_feasible 600.4s
+[4/60    696s] sa   D=120 seed= 41 -> 400→400 feasible 94.3s
+[5/60    799s] milp D=120 seed= 23 -> 389→294 timeout_feasible 600.4s
+[6/60    897s] sa   D=120 seed= 61 -> 413→413 feasible 97.7s
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/resource_tracker.py:324: UserWarning: resource_tracker: There appear to be 5 leaked semaphore objects to clean up at shutdown: {'/mp-ed7l2a26', '/mp-ffq9qpbj', '/mp-k395ymq1', '/mp-hbktphbk', '/mp-rlgcs4ch'}
+  warnings.warn(
+54 tác vụ cần chạy (6 đã có).
+[1/54    601s] milp D=120 seed= 61 -> 413→318 timeout_feasible 600.4s
+[2/54    601s] milp D=120 seed= 41 -> 400→305 timeout_feasible 600.5s
+[3/54    698s] sa   D=120 seed= 89 -> 419→419 feasible 97.2s
+[4/54    778s] sa   D=100 seed= 17 -> 341→338 feasible 79.1s
+[5/54   1202s] milp D=120 seed= 89 -> 419→322 timeout_feasible 600.3s
+[6/54   1286s] sa   D=100 seed= 23 -> 336→334 feasible 84.3s
+[7/54   1378s] milp D=100 seed= 17 -> 341→261 timeout_feasible 600.5s
+[8/54   1474s] sa   D=100 seed= 41 -> 344→344 feasible 96.1s
+[9/54   1887s] milp D=100 seed= 23 -> 336→250 timeout_feasible 600.7s
+[10/54   2040s] sa   D=100 seed= 61 -> 356→356 feasible 152.6s
+[11/54   2076s] milp D=100 seed= 41 -> 344→262 timeout_feasible 601.0s
+[12/54   2241s] sa   D=100 seed= 89 -> 359→359 feasible 165.0s
+[13/54   2535s] milp D=100 seed= 89 -> 359→272 timeout_feasible 293.8s
+[14/54   2535s] milp D=100 seed= 61 -> 356→270 timeout_feasible 495.3s
+[15/54   2587s] milp D= 80 seed= 17 -> 278→None timeout_no_incumbent 50.9s
+[16/54   2741s] sa   D= 80 seed= 17 -> 278→278 feasible 205.0s
+[17/54   2776s] sa   D= 80 seed= 23 -> 278→278 feasible 188.6s
+[18/54   2940s] sa   D= 80 seed= 41 -> 286→286 feasible 164.2s
+[19/54   3112s] milp D= 80 seed= 41 -> 286→224 timeout_feasible 171.9s
+[20/54   3112s] milp D= 80 seed= 23 -> 278→207 timeout_feasible 371.2s
+[21/54   3309s] sa   D= 80 seed= 61 -> 298→298 feasible 195.9s
+[22/54   3492s] sa   D= 80 seed= 89 -> 296→296 feasible 183.3s
+[23/54   3714s] milp D= 80 seed= 61 -> 298→225 timeout_feasible 600.9s
+[24/54   3744s] milp D= 80 seed= 89 -> 296→212 timeout_feasible 251.1s
+[25/54   3753s] milp D= 60 seed= 17 -> 220→None timeout_no_incumbent 9.6s
+[26/54   3792s] sa   D= 60 seed= 17 -> 220→220 feasible 78.0s
+[27/54   3794s] milp D= 60 seed= 23 -> 209→None timeout_no_incumbent 2.4s
+[28/54   3807s] sa   D= 60 seed= 23 -> 209→209 feasible 53.2s
+[29/54   3810s] milp D= 60 seed= 41 -> 227→None timeout_no_incumbent 3.7s
+[30/54   3849s] sa   D= 60 seed= 41 -> 227→227 feasible 54.6s
+[31/54   3852s] milp D= 60 seed= 61 -> 224→None timeout_no_incumbent 2.6s
+[32/54   3865s] sa   D= 60 seed= 61 -> 224→224 feasible 54.2s
+[33/54   3876s] milp D= 60 seed= 89 -> 227→None timeout_no_incumbent 10.8s
+[34/54   3908s] sa   D= 60 seed= 89 -> 227→227 feasible 56.0s
+[35/54   3909s] milp D= 40 seed= 17 -> 157→None timeout_no_incumbent 1.0s
+[36/54   3918s] sa   D= 40 seed= 17 -> 157→157 feasible 42.3s
+[37/54   3933s] milp D= 40 seed= 23 -> 142→111 timeout_feasible 15.2s
+[38/54   3954s] sa   D= 40 seed= 23 -> 142→140 feasible 44.8s
+[39/54   3958s] milp D= 40 seed= 41 -> 157→None timeout_no_incumbent 3.8s
+[40/54   3979s] sa   D= 40 seed= 41 -> 157→157 feasible 45.2s
+[41/54   3984s] milp D= 40 seed= 61 -> 158→None timeout_no_incumbent 5.2s
+[42/54   4002s] sa   D= 40 seed= 61 -> 158→158 feasible 44.3s
+[43/54   4024s] sa   D= 40 seed= 89 -> 146→146 feasible 39.8s
+[44/54   4047s] sa   D= 20 seed= 17 -> 84→84 feasible 23.7s
+[45/54   4060s] milp D= 20 seed= 17 -> 84→59 optimal 12.6s
+[46/54   4073s] milp D= 40 seed= 89 -> 146→109 timeout_feasible 70.6s
+[47/54   4078s] milp D= 20 seed= 23 -> 74→77 timeout_feasible 5.2s
+[48/54   4083s] sa   D= 20 seed= 23 -> 74→74 feasible 23.1s
+[49/54   4088s] milp D= 20 seed= 41 -> 92→None timeout_no_incumbent 5.1s
+[50/54   4106s] sa   D= 20 seed= 41 -> 92→92 feasible 28.1s
+[51/54   4116s] sa   D= 20 seed= 61 -> 85→85 feasible 27.1s
+[52/54   4116s] milp D= 20 seed= 61 -> 85→63 timeout_feasible 9.9s
+[53/54   4121s] milp D= 20 seed= 89 -> 79→63 timeout_feasible 5.1s
+[54/54   4142s] sa   D= 20 seed= 89 -> 79→79 feasible 25.9s
+50 tác vụ cần chạy (10 đã có).
+[1/50    114s] sa   D=120 seed= 23 -> 389→385 feasible 113.3s
+[2/50    119s] sa   D=120 seed= 17 -> 391→371 feasible 117.9s
+[3/50    236s] sa   D=120 seed= 41 -> 400→384 feasible 122.1s
+[4/50    250s] sa   D=120 seed= 61 -> 413→393 feasible 130.8s
+[5/50    348s] sa   D=100 seed= 17 -> 341→325 feasible 98.7s
+[6/50    367s] sa   D=120 seed= 89 -> 419→396 feasible 130.6s
+[7/50    451s] sa   D=100 seed= 23 -> 336→309 feasible 102.7s
+[8/50    468s] sa   D=100 seed= 41 -> 344→333 feasible 100.5s
+[9/50    558s] sa   D=100 seed= 61 -> 356→337 feasible 106.9s
+[10/50    672s] sa   D=100 seed= 89 -> 359→341 feasible 114.0s
+[11/50   1068s] milp D=100 seed= 61 -> 356→267 timeout_feasible 600.4s
+[12/50   1152s] sa   D= 80 seed= 17 -> 278→260 feasible 83.4s
+[13/50   1273s] milp D=100 seed= 89 -> 359→265 timeout_feasible 600.4s
+[14/50   1361s] sa   D= 80 seed= 23 -> 278→267 feasible 88.2s
+[15/50   1752s] milp D= 80 seed= 17 -> 278→211 timeout_feasible 600.4s
+[16/50   1999s] milp D= 80 seed= 23 -> 278→205 timeout_feasible 637.5s
+[17/50   2034s] sa   D= 80 seed= 41 -> 286→278 feasible 281.4s
+[18/50   2291s] sa   D= 80 seed= 61 -> 298→287 feasible 256.6s
+[19/50   2571s] sa   D= 80 seed= 89 -> 296→278 feasible 280.4s
+[20/50   2666s] milp D= 80 seed= 41 -> 286→223 timeout_feasible 667.6s
+[21/50   2906s] sa   D= 60 seed= 17 -> 220→205 feasible 239.3s
+[22/50   3172s] milp D= 80 seed= 89 -> 296→212 timeout_feasible 600.9s
+[23/50   3361s] sa   D= 60 seed= 23 -> 209→204 feasible 188.1s
+[24/50   3507s] milp D= 60 seed= 17 -> 220→173 timeout_feasible 601.0s
+[25/50   3701s] sa   D= 60 seed= 41 -> 227→214 feasible 193.9s
+[26/50   3962s] milp D= 60 seed= 23 -> 209→155 timeout_feasible 600.8s
+[27/50   4160s] sa   D= 60 seed= 61 -> 224→213 feasible 197.9s
+[28/50   4302s] milp D= 60 seed= 41 -> 227→178 timeout_feasible 600.9s
+[29/50   4504s] sa   D= 60 seed= 89 -> 227→210 feasible 201.2s
+[30/50   4784s] milp D= 60 seed= 61 -> 224→168 timeout_feasible 624.3s
+[31/50   4921s] sa   D= 40 seed= 17 -> 157→143 feasible 136.5s
+[32/50   5105s] milp D= 60 seed= 89 -> 227→163 timeout_feasible 601.3s
+[33/50   5238s] sa   D= 40 seed= 23 -> 142→132 feasible 132.0s
+[34/50   5522s] milp D= 40 seed= 17 -> 157→118 timeout_feasible 600.8s
+[35/50   5642s] sa   D= 40 seed= 41 -> 157→151 feasible 119.7s
+[36/50   5838s] milp D= 40 seed= 23 -> 142→109 timeout_feasible 600.8s
+[37/50   5974s] sa   D= 40 seed= 61 -> 158→153 feasible 135.3s
+[38/50   6243s] milp D= 40 seed= 41 -> 157→123 timeout_feasible 601.1s
+[39/50   6366s] sa   D= 40 seed= 89 -> 146→140 feasible 122.5s
+[40/50   6575s] milp D= 40 seed= 61 -> 158→119 timeout_feasible 600.8s
+[41/50   6656s] sa   D= 20 seed= 17 -> 84→77 feasible 81.2s
+[42/50   6726s] sa   D= 20 seed= 23 -> 74→68 feasible 69.4s
+[43/50   6751s] milp D= 20 seed= 23 -> 74→55 optimal 24.6s
+[44/50   6836s] sa   D= 20 seed= 41 -> 92→91 feasible 85.1s
+[45/50   6890s] milp D= 20 seed= 41 -> 92→68 optimal 53.5s
+[46/50   6967s] milp D= 40 seed= 89 -> 146→108 timeout_feasible 600.7s
+[47/50   6968s] sa   D= 20 seed= 61 -> 85→77 feasible 78.5s
+[48/50   7000s] milp D= 20 seed= 61 -> 85→62 optimal 33.1s
+[49/50   7019s] milp D= 20 seed= 89 -> 79→56 optimal 18.3s
+[50/50   7036s] sa   D= 20 seed= 89 -> 79→70 feasible 68.1s
+0 tác vụ cần chạy (60 đã có).
+0 tác vụ cần chạy (60 đã có).
+0 tác vụ cần chạy (60 đã có).
+0 tác vụ cần chạy (60 đã có).
+0 tác vụ cần chạy (60 đã có).
+0 tác vụ cần chạy (60 đã có).

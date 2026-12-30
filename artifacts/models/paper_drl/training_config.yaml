@@ -1,0 +1,48 @@
+actor_width: 256
+batch_size: 256
+budget:
+  capacity: 4
+  changed_links: 25
+  connectivity: 12
+  optical: null
+  optical_fraction: 0.35
+  strict: null
+clip: 0.2
+critic_width: 512
+curriculum:
+- - 20
+  - 40
+  - 60
+- - 20
+  - 40
+  - 60
+  - 80
+  - 100
+d_max: 200
+dynamic: true
+entropy: 0.01
+epochs: 5
+evaluation_levels:
+- 20
+- 40
+- 60
+- 80
+- 100
+- 120
+gae_lambda: 0.95
+grace: 2
+k: 10
+learning_rate: 0.0003
+max_episode_steps: 96
+n_envs: 16
+physical_mask: true
+pool: 10
+profile: paper_drl
+resume: null
+rollout: 512
+seed: 2026
+shared_scorer: true
+step_cost: 0.0
+steps: 30000
+use_curriculum: true
+use_masking: true

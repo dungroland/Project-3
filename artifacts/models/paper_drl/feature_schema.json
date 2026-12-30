@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "global": [
+    "demand_ratio",
+    "offered_traffic",
+    "current_improvement",
+    "best_improvement",
+    "episode_progress",
+    "budget_peak",
+    "ip_activity",
+    "feasible"
+  ],
+  "demand": [
+    "present",
+    "bandwidth",
+    "source_index",
+    "destination_index",
+    "hops",
+    "release_potential"
+  ],
+  "candidate": [
+    "present",
+    "hops",
+    "dynamic_weight",
+    "added",
+    "released",
+    "net_change",
+    "peak_ip_use",
+    "mean_ip_use",
+    "peak_fiber_use",
+    "mean_fragmentation",
+    "trial_feasible",
+    "budget_peak"
+  ]
+}

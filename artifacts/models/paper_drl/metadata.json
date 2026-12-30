@@ -1,0 +1,33 @@
+{
+  "feature_version": 1,
+  "d_max": 200,
+  "k": 10,
+  "profile": "paper_drl",
+  "env": {
+    "d_max": 200,
+    "k": 10,
+    "pool": 10,
+    "max_steps": 96,
+    "grace": 2,
+    "optical_k": 4,
+    "b_max": 100,
+    "dynamic": true,
+    "physical_mask": true,
+    "step_cost": 0.0
+  },
+  "budget": {
+    "strict": null,
+    "connectivity": 12,
+    "capacity": 4,
+    "optical": null,
+    "changed_links": 25,
+    "optical_fraction": 0.35
+  },
+  "seed": 2026,
+  "total_steps": 30208,
+  "steps_this_run": 30208,
+  "runtime": 23629.325141208246,
+  "cancelled": false,
+  "policy": "shared_scorer",
+  "masking": true
+}

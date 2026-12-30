@@ -12,3 +12,6 @@ artifacts/checkpoints/
 
 .env-python
 *.tsbuildinfo
+
+# Model > 100 MB, vượt giới hạn của GitHub
+artifacts/models/**/*.zip

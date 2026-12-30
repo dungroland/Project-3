@@ -1,0 +1,31 @@
+30 tác vụ cần chạy (60 đã có).
+[1/30   1864s] drl  D=100 seed= 41 -> 344→319 feasible 1850.8s
+[2/30   1914s] drl  D=100 seed= 23 -> 336→311 feasible 1900.5s
+[3/30   2010s] drl  D=100 seed= 17 -> 341→336 feasible 1996.7s
+[4/30   2650s] drl  D=120 seed= 23 -> 389→366 feasible 2636.8s
+[5/30   2744s] drl  D=120 seed= 41 -> 400→381 feasible 2730.8s
+[6/30   2927s] drl  D=120 seed= 17 -> 391→376 feasible 2913.6s
+[7/30   3035s] drl  D=120 seed= 61 -> 413→398 feasible 3022.1s
+[8/30   3098s] drl  D=120 seed= 89 -> 419→406 feasible 3085.3s
+[9/30   3309s] drl  D= 80 seed= 17 -> 278→264 feasible 1296.7s
+[10/30   3891s] drl  D= 60 seed= 17 -> 220→200 feasible 790.8s
+[11/30   3937s] drl  D= 80 seed= 23 -> 278→255 feasible 1284.2s
+[12/30   3972s] drl  D=100 seed= 61 -> 356→343 feasible 2105.5s
+[13/30   4028s] drl  D=100 seed= 89 -> 359→342 feasible 2111.7s
+[14/30   4053s] drl  D= 80 seed= 41 -> 286→271 feasible 1306.7s
+[15/30   4071s] drl  D= 60 seed= 23 -> 209→188 feasible 759.6s
+[16/30   4130s] drl  D= 40 seed= 41 -> 157→145 feasible 56.9s
+[17/30   4191s] drl  D= 40 seed= 61 -> 158→148 feasible 58.5s
+[18/30   4280s] drl  D= 80 seed= 61 -> 298→282 feasible 1351.3s
+[19/30   4367s] drl  D= 80 seed= 89 -> 296→277 feasible 1329.6s
+[20/30   4413s] drl  D= 20 seed= 17 -> 84→67 feasible 130.7s
+[21/30   4433s] drl  D= 40 seed= 17 -> 157→144 feasible 402.7s
+[22/30   4446s] drl  D= 40 seed= 23 -> 142→131 feasible 390.9s
+[23/30   4454s] drl  D= 20 seed= 61 -> 85→75 feasible 18.7s
+[24/30   4497s] drl  D= 20 seed= 23 -> 74→69 feasible 127.8s
+[25/30   4538s] drl  D= 20 seed= 41 -> 92→81 feasible 122.0s
+[26/30   4547s] drl  D= 40 seed= 89 -> 146→124 feasible 354.5s
+[27/30   4551s] drl  D= 20 seed= 89 -> 79→67 feasible 102.0s
+[28/30   4609s] drl  D= 60 seed= 41 -> 227→215 feasible 715.3s
+[29/30   4627s] drl  D= 60 seed= 61 -> 224→216 feasible 687.7s
+[30/30   4638s] drl  D= 60 seed= 89 -> 227→213 feasible 664.3s
