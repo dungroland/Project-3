@@ -1,0 +1,28 @@
+profile: paper_drl
+mode: sequential
+bandwidth: [20, 100]
+budget: {connectivity: 12, capacity: 4, optical_fraction: 0.35, changed_links: 25}
+training:
+  steps: 150000
+  # Mask chặn cả ứng viên mà trial repair báo không khả thi. Với mask chỉ cấu trúc, 86% hành động bị
+  # từ chối (-0.25) và policy sụp về Stop ngay bước đầu (artifacts/models/paper_drl_collapsed_structural_mask).
+  physical_mask: true
+  # Bỏ phí 0.01/bước của bài báo: trên topology tái dựng, mỗi reroute chỉ giảm lightpath sau grace
+  # và mức giảm nhỏ, nên 96 × 0.01 lấn át lợi ích và policy lại sụp về Stop
+  # (artifacts/models/paper_drl_collapsed_step_cost).
+  step_cost: 0.0
+  d_max: 200
+  k: 10
+  pool: 10
+  max_episode_steps: 96
+  grace: 2
+  learning_rate: 0.0003
+  rollout: 512
+  batch_size: 256
+  epochs: 5
+  gae_lambda: 0.95
+  entropy: 0.01
+  clip: 0.2
+  curriculum: [[20, 40, 60], [20, 40, 60, 80, 100]]
+  # Validation trong lúc train chỉ để chọn checkpoint; đánh giá đầy đủ 20–120 do scripts/paper2.py làm.
+  evaluation_levels: [20, 40, 60]
