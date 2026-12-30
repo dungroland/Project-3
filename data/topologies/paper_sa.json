@@ -1,0 +1,349 @@
+{
+  "id": "paper_sa",
+  "name": "Topology tái dựng SA",
+  "optical_nodes": [
+    {
+      "id": "O01",
+      "x": 5.0,
+      "y": 0.0
+    },
+    {
+      "id": "O02",
+      "x": 4.04508,
+      "y": 2.93893
+    },
+    {
+      "id": "O03",
+      "x": 1.54508,
+      "y": 4.75528
+    },
+    {
+      "id": "O04",
+      "x": -1.54508,
+      "y": 4.75528
+    },
+    {
+      "id": "O05",
+      "x": -4.04508,
+      "y": 2.93893
+    },
+    {
+      "id": "O06",
+      "x": -5.0,
+      "y": 0.0
+    },
+    {
+      "id": "O07",
+      "x": -4.04508,
+      "y": -2.93893
+    },
+    {
+      "id": "O08",
+      "x": -1.54508,
+      "y": -4.75528
+    },
+    {
+      "id": "O09",
+      "x": 1.54508,
+      "y": -4.75528
+    },
+    {
+      "id": "O10",
+      "x": 4.04508,
+      "y": -2.93893
+    }
+  ],
+  "routers": [
+    {
+      "id": "R01",
+      "optical": "O01"
+    },
+    {
+      "id": "R02",
+      "optical": "O02"
+    },
+    {
+      "id": "R03",
+      "optical": "O04"
+    },
+    {
+      "id": "R04",
+      "optical": "O06"
+    },
+    {
+      "id": "R05",
+      "optical": "O07"
+    },
+    {
+      "id": "R06",
+      "optical": "O09"
+    }
+  ],
+  "fibers": [
+    {
+      "id": "F001",
+      "source": "O01",
+      "target": "O02",
+      "length": 107.71,
+      "wavelengths": 70
+    },
+    {
+      "id": "F002",
+      "source": "O02",
+      "target": "O01",
+      "length": 107.71,
+      "wavelengths": 70
+    },
+    {
+      "id": "F003",
+      "source": "O01",
+      "target": "O10",
+      "length": 107.71,
+      "wavelengths": 70
+    },
+    {
+      "id": "F004",
+      "source": "O10",
+      "target": "O01",
+      "length": 107.71,
+      "wavelengths": 70
+    },
+    {
+      "id": "F005",
+      "source": "O02",
+      "target": "O03",
+      "length": 107.7,
+      "wavelengths": 70
+    },
+    {
+      "id": "F006",
+      "source": "O03",
+      "target": "O02",
+      "length": 107.7,
+      "wavelengths": 70
+    },
+    {
+      "id": "F007",
+      "source": "O03",
+      "target": "O04",
+      "length": 107.7,
+      "wavelengths": 70
+    },
+    {
+      "id": "F008",
+      "source": "O04",
+      "target": "O03",
+      "length": 107.7,
+      "wavelengths": 70
+    },
+    {
+      "id": "F009",
+      "source": "O03",
+      "target": "O10",
+      "length": 257.71,
+      "wavelengths": 70
+    },
+    {
+      "id": "F010",
+      "source": "O10",
+      "target": "O03",
+      "length": 257.71,
+      "wavelengths": 70
+    },
+    {
+      "id": "F011",
+      "source": "O04",
+      "target": "O05",
+      "length": 107.7,
+      "wavelengths": 70
+    },
+    {
+      "id": "F012",
+      "source": "O05",
+      "target": "O04",
+      "length": 107.7,
+      "wavelengths": 70
+    },
+    {
+      "id": "F013",
+      "source": "O04",
+      "target": "O09",
+      "length": 315.0,
+      "wavelengths": 70
+    },
+    {
+      "id": "F014",
+      "source": "O09",
+      "target": "O04",
+      "length": 315.0,
+      "wavelengths": 70
+    },
+    {
+      "id": "F015",
+      "source": "O05",
+      "target": "O06",
+      "length": 107.71,
+      "wavelengths": 70
+    },
+    {
+      "id": "F016",
+      "source": "O06",
+      "target": "O05",
+      "length": 107.71,
+      "wavelengths": 70
+    },
+    {
+      "id": "F017",
+      "source": "O05",
+      "target": "O08",
+      "length": 257.71,
+      "wavelengths": 70
+    },
+    {
+      "id": "F018",
+      "source": "O08",
+      "target": "O05",
+      "length": 257.71,
+      "wavelengths": 70
+    },
+    {
+      "id": "F019",
+      "source": "O06",
+      "target": "O07",
+      "length": 107.71,
+      "wavelengths": 70
+    },
+    {
+      "id": "F020",
+      "source": "O07",
+      "target": "O06",
+      "length": 107.71,
+      "wavelengths": 70
+    },
+    {
+      "id": "F021",
+      "source": "O07",
+      "target": "O08",
+      "length": 107.7,
+      "wavelengths": 70
+    },
+    {
+      "id": "F022",
+      "source": "O08",
+      "target": "O07",
+      "length": 107.7,
+      "wavelengths": 70
+    },
+    {
+      "id": "F023",
+      "source": "O07",
+      "target": "O10",
+      "length": 257.7,
+      "wavelengths": 70
+    },
+    {
+      "id": "F024",
+      "source": "O10",
+      "target": "O07",
+      "length": 257.7,
+      "wavelengths": 70
+    },
+    {
+      "id": "F025",
+      "source": "O08",
+      "target": "O09",
+      "length": 107.7,
+      "wavelengths": 70
+    },
+    {
+      "id": "F026",
+      "source": "O09",
+      "target": "O08",
+      "length": 107.7,
+      "wavelengths": 70
+    },
+    {
+      "id": "F027",
+      "source": "O09",
+      "target": "O10",
+      "length": 107.7,
+      "wavelengths": 70
+    },
+    {
+      "id": "F028",
+      "source": "O10",
+      "target": "O09",
+      "length": 107.7,
+      "wavelengths": 70
+    }
+  ],
+  "ip_links": [
+    [
+      "R01",
+      "R02"
+    ],
+    [
+      "R02",
+      "R01"
+    ],
+    [
+      "R01",
+      "R05"
+    ],
+    [
+      "R05",
+      "R01"
+    ],
+    [
+      "R01",
+      "R06"
+    ],
+    [
+      "R06",
+      "R01"
+    ],
+    [
+      "R02",
+      "R03"
+    ],
+    [
+      "R03",
+      "R02"
+    ],
+    [
+      "R02",
+      "R05"
+    ],
+    [
+      "R05",
+      "R02"
+    ],
+    [
+      "R03",
+      "R04"
+    ],
+    [
+      "R04",
+      "R03"
+    ],
+    [
+      "R04",
+      "R05"
+    ],
+    [
+      "R05",
+      "R04"
+    ],
+    [
+      "R05",
+      "R06"
+    ],
+    [
+      "R06",
+      "R05"
+    ]
+  ],
+  "nominal_capacity": 80,
+  "utilization_factor": 1.0,
+  "topology_seed": 17
+}
